@@ -45,10 +45,10 @@ $$\text{İdeal Kilo Aralığı} = 18.5 \times \text{Boy (m)}^2 \quad \text{ile} 
 
 ```bash
 # Repoyu klonla
-git clone [https://github.com/NezirEmirErsu/](https://github.com/NezirEmirErsu/)<repo-adin>.git
+git clone https://github.com/NezirEmirErsu/Boy-Kilo-indeksi-VK-.git
 
 # Klasöre gir
-cd <repo-adin>
+cd Boy-Kilo-indeksi-VK-
 
 # Gerekli kütüphaneyi kur
 pip install -r requirements.txt
