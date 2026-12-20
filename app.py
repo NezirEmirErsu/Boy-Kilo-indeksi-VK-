@@ -11,6 +11,7 @@
 
 import streamlit as st 
 
+st.set_page_config(page_title="boy-kilo endeksi (VKİ)",page_icon="⚖️",layout="centered")
 st.title("Boy-Kilo endeksi")
 
 boy_cm = st.number_input("Boyunuz (cm): ",min_value=0.0)
