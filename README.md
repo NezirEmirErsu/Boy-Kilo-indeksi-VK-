@@ -2,7 +2,7 @@
 
 Boy ve kilo bilgilerinizi girerek saniyeler içinde **Vücut Kitle Endeksinizi (BMI)** ve **ideal kilo aralığınızı** hesaplayan sade, hızlı bir web uygulaması.
 
-> **Canlı Demo:** [Buraya Streamlit Cloud linkini ekle]
+> **Canlı Demo:** [https://boy-kilo-endeksi.streamlit.app/]
 
 ---
 
